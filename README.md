@@ -63,7 +63,7 @@ EAC never knows anything changed.
 ## Build
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/wine-stack-fix.git
+git clone https://github.com/SLiMBokER/wine-stack-fix.git
 cd wine-stack-fix
 gcc -O2 -shared -fPIC -o wine_stack_fix.so wine_stack_fix.c -ldl -lpthread
 ```
